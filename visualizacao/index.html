@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PageRank — dos links ao ranking</title>
+</head>
+<body>
+  <header>
+    <div><p class="eyebrow">Cálculo Numérico · UFPel</p><h1>Dos links ao ranking<span>.</span></h1></div>
+    <label class="cenario">Comparar rede<select id="cenario" disabled aria-label="Rede exibida"></select></label>
+  </header>
+  <main>
+    <section class="visual" aria-label="Grafo interativo de páginas e links">
+      <div class="graph-heading"><p id="escala" role="status">Calculando as pontuações…</p><button id="centralizar" disabled>Centralizar</button></div>
+      <div id="grafo"></div>
+      <div class="graph-footer"><span>Arraste os nós ou o fundo · Role para aproximar</span><span>Setas indicam o destino do link</span></div>
+    </section>
+    <aside>
+      <section><p class="eyebrow">Importância na rede</p><h2>Ranking</h2><p class="muted">O tamanho do nó acompanha sua pontuação.</p><ol id="ranking" aria-label="Ranking de páginas"></ol></section>
+      <section id="detalhe" aria-live="polite"><h2>Explore as conexões</h2><p class="muted">Selecione uma página no grafo ou no ranking.</p></section>
+      <p id="metodo" class="muted"></p>
+    </aside>
+  </main>
+  <p class="nota">Mover uma página muda apenas sua posição visual. Clique no fundo para limpar a seleção.</p>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

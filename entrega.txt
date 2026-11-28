@@ -1,0 +1,15 @@
+TRABALHO FINAL — CÁLCULO NUMÉRICO COMPUTACIONAL — UFPel
+PageRank: dos links ao ranking
+Daniel Pôrto Núñez
+
+Google Colab (notebook):
+https://colab.research.google.com/drive/1Twdurj7B7BQtlEmeirg4-q6XzERacmcz?usp=sharing
+
+GitHub (código, dados e instruções):
+https://github.com/dpnunez/pagerank-cnc
+
+Apresentação em PDF (arquivo que acompanha esta entrega):
+pagerank-apresentacao.pdf
+
+PDF no GitHub:
+https://github.com/dpnunez/pagerank-cnc/blob/main/apresentacao/pagerank-apresentacao.pdf

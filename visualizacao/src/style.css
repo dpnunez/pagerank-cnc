@@ -1,0 +1,38 @@
+:root { font-family: Inter, system-ui, sans-serif; color: #202b3d; background: #f5f7fb; color-scheme: light; }
+* { box-sizing: border-box; }
+body { max-width: 1500px; margin: auto; padding: 38px 40px 22px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-bottom: 30px; }
+h1 { font-size: clamp(24px, 3vw, 38px); letter-spacing: -1.2px; margin: 6px 0 0; font-weight: 650; }
+h1 span { color: #315fbd; }
+h2 { font-size: 19px; margin: 6px 0 12px; font-weight: 600; }
+p { line-height: 1.6; margin: 0; }
+.eyebrow { color: #596b85; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; }
+.muted, .nota { color: #58677d; font-size: 13px; }
+.cenario { display: grid; gap: 8px; font-size: 12px; color: #58677d; min-width: 180px; }
+button, select { font: inherit; color: inherit; border: 1px solid #cbd4e2; background: #ffffff; border-radius: 7px; padding: 9px 12px; cursor: pointer; }
+button:hover, select:hover { border-color: #6681b0; }
+button:focus-visible, select:focus-visible { outline: 2px solid #315fbd; outline-offset: 3px; }
+button:disabled, select:disabled { cursor: wait; opacity: .5; }
+main { display: grid; grid-template-columns: minmax(0, 1fr) 280px; border: 1px solid #d8dfeb; border-radius: 12px; overflow: hidden; }
+.visual { position: relative; min-width: 0; background: radial-gradient(ellipse at center, #ffffff, #edf2f9 80%); }
+#grafo { height: 620px; }
+.graph-heading { display: flex; justify-content: space-between; align-items: start; gap: 12px; position: absolute; z-index: 2; inset: 18px 20px auto; pointer-events: none; }
+.graph-heading p { color: #52627b; font-size: 12px; max-width: 70%; }
+.graph-heading button { font-size: 11px; pointer-events: auto; }
+.graph-footer { position: absolute; inset: auto 20px 17px; display: flex; flex-wrap: wrap; gap: 6px 22px; color: #5d6d85; font-size: 11px; pointer-events: none; }
+aside { background: #ffffff; border-left: 1px solid #d8dfeb; padding: 25px 22px; }
+aside section + section { margin-top: 26px; padding-top: 23px; border-top: 1px solid #d8dfeb; }
+#ranking { padding: 0; margin: 20px 0 0; list-style: none; display: grid; gap: 4px; max-height: 290px; overflow-y: auto; }
+#ranking button { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; background: transparent; border-color: transparent; padding: 10px 7px; font-size: 13px; }
+#ranking button:hover, #ranking button[aria-pressed="true"] { background: #e8effc; }
+#ranking .posicao { color: #5e6f89; font-size: 11px; min-width: 12px; }
+#ranking strong { margin-left: auto; color: #315fbd; font-size: 12px; font-variant-numeric: tabular-nums; font-weight: 500; }
+#detalhe .pontuacao { font-size: 26px; color: #315fbd; margin: 2px 0 9px; }
+#detalhe p { font-size: 13px; }
+#detalhe .entrada { color: #a4510b; }
+#detalhe .saida { color: #315fbd; }
+#metodo { border-top: 1px solid #d8dfeb; padding-top: 18px; margin-top: 22px; font-size: 11px; }
+.nota { margin-top: 15px; font-size: 11px; }
+@media (max-width: 760px) { body { padding: 22px 16px; } header { align-items: start; flex-direction: column; gap: 18px; } .cenario { width: 100%; } main { grid-template-columns: 1fr; } #grafo { height: 460px; } aside { border-left: 0; border-top: 1px solid #d8dfeb; } .graph-footer { font-size: 10px; } }
+
+.arestas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: hidden; }
