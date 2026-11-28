@@ -1,6 +1,11 @@
 TRABALHO FINAL — CÁLCULO NUMÉRICO COMPUTACIONAL — UFPel
 PageRank: dos links ao ranking
-Daniel Pôrto Núñez
+Integrantes:
+marlonjlweberf@gmail.com
+chrismkringel@gmail.com
+linconthielretzlaff@gmail.com
+daniel.pnunes@inf.ufpel.edu.br
+rafaelbelemteixeira@yahoo.com.br
 
 Google Colab (notebook):
 https://colab.research.google.com/drive/1Twdurj7B7BQtlEmeirg4-q6XzERacmcz?usp=sharing
